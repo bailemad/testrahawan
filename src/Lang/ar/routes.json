@@ -1,0 +1,34 @@
+{
+  "start": {
+    "path": "",
+    "title": "بوابة بيانات رهوان"
+  },
+  "about-us": {
+    "path": "about-us",
+    "title": "نبذة عنا"
+  },
+  "about": {
+    "path": "about-this-website",
+    "title": "حول هذا الموقع"
+  },
+  "vision": {
+    "path": "vision",
+    "title": "رؤيتنا"
+  },
+  "service": {
+    "path": "service",
+    "title": "خدماتنا"
+  },
+  "join-us": {
+    "path": "joinus",
+    "title": "انضم الينا"
+  },
+  "register": {
+    "path": "sign-up",
+    "title": "التسجيل"
+  },
+  "login": {
+    "path": "login",
+    "title": "تسجيل دخول"
+  }
+}

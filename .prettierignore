@@ -1,0 +1,14 @@
+/node_modules
+/.yarn
+/dist
+/src/lib/
+/src/global/fonts
+*.js
+
+/docs
+/.vscode
+node_modules
+.yarn
+.eslintrc.json
+package.json
+package-lock.json

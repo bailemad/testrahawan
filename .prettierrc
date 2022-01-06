@@ -1,0 +1,18 @@
+{
+    "printWidth": 80,
+    "singleQuote": true,
+    "semi": true,
+    "tabWidth": 4,
+    "trailingComma": "all",
+    "jsxBracketSameLine": false,
+    "endOfLine": "auto",
+    "prettier.jsxBracketSameLine": true,
+    "overrides": [
+        {
+            "files": ["*.tsx", "*.ts", "*.json", "*.yml"],
+            "options": {
+                "tabWidth": 2
+            }
+        }
+    ]
+}

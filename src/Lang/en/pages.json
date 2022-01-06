@@ -1,0 +1,82 @@
+{
+  "startpage": {
+    "tab_placeholder": "Tabs",
+    "seo_description": "Rahawan's data portal for driving, exploring new way of income",
+    "seo_title": "The Rahawan dataportal",
+    "tab_title_1": "Drive and Hide",
+    "tab_title_2": "Ride with us",
+    "tab_text_1": "Get in the driver’s seat and get paid",
+    "explore_concepts": "Explore concepts and terminologies",
+    "explore_specs": "Explore specifications of information and data models",
+    "search_datasets_format": "Search datasets in the {{category}} category",
+    "social_meta_title": "The Rahawan dataportal",
+    "social_meta_description": "Rahawan's data portal for driving, exploring new way of income"
+  },
+
+  "aboutuspage": {
+    "heading": "About us",
+    "read-more": "Reade more",
+    "reimagine-text": "Come reimagine with us.",
+    "reimagine-btn": "Career",
+    "strategy-title": "Our strategy",
+    "strategy-text": "Our strategy is based on the values we are committed to, which are integrity, credibility, transparency and innovation, which are the main pillars on which we rely to conduct our daily operations.",
+    "task-title": "Our Task",
+    "task-text": "Providing a unique transportation service that meets the needs of customers in accordance with international standards.",
+    "value-title": "Our Values",
+    "value-text": "The main principle in our management is integrity.",
+    "credibility-title": "Credibility",
+    "credibility-text": "Gaining, maintaining and enhancing the trust of our customers for the long term.",
+    "innovation-title": "Innovation",
+    "innovation-text": "Our in-depth experience with the market needs allows us to provide a variety of distinguished services.",
+    "transparency-title": "Transparency",
+    "transparency-text": "We conduct our business with the highest degree of transparency and in full compliance with international standards for the practice of activity.",
+    "why-title": "Why Rahawan?",
+    "why-text": "With Rahwan... Your safety is par excellence With your use of a Rahwan on your trips, the trip is covered by insurance against injuries with Misr Insurance Company without incurring any additional costs."
+  },
+  "servicepage": {
+    "heading": "Our Service",
+    "read-more": "Reade more",
+    "possibility-title": "The possibility to do the rides of your choice for the means of transport you want",
+    "possibility-text": "possibility to do the rides of your choice for the means of.",
+    "downloadapp-title": "Download the app and see more of Rawan's options",
+    "downloadapp-text": "app and see more of Rawan's options",
+    "continuous-title": "Continuous offers of Rahuan options",
+    "continuous-text": "The main principle in our management is integrity.",
+    "rahawanvip-title": "Rahawan VIP",
+    "rahawanvip-text": "To serve businessmen and investors and characterized by the availability of the latest types of cars in the world.",
+    "rahawanroutine-title": "Rahawan Routine",
+    "rahawanroutine-text": "Provide daily transport services to people, companies and small groups.",
+    "advantages-title": "The advantages of choosing Rahawan",
+    "advantages-text": "Low and competitive price can be negotiated, Your choice of Routine Pawns enjoy the trip, You want to go to work, private, airport, club.",
+    "rahawanfemale-title": "Rahawan female",
+    "rahawanfemale-text": "Providing transport services for women only through female partners of Rawan (Kabaten)"
+  },
+  "visionpage": {
+    "heading": "Our Vision",
+    "read-more": "Reade more",
+    "developing-title": "We are developing and improving the culture of transportation",
+    "developing-text": "Applying the highest standards of security and safety and compatibility with the ATS smart transport system.",
+    "keen-title": "Always keen to work through the principle of social responsibility (CSR)",
+    "keen-text": "Cooperation and participation with institutions to contribute to current issues (unemployment - road accidents - sexual harassment - inclusion of people of determination and their participation in daily work)",
+    "security-title": "Security and Safety",
+    "security-text": "Observing security and safety standards to preserve our customers and partners",
+    "userfrinedly-title": "User-friendly application",
+    "userfrinedly-text": "Tracking and control system with fast response and effective handling",
+    "maintain-title": "Maintain confidentiality of customer information",
+    "maintain-text": "Confidence in dealing and preserving our customers' data."
+  },
+  "notfoundpage": {
+    "heading": "404 - Page not found",
+    "body": "The page you requested could not be found. Hopefully one of these links can help you find the information.",
+    "startpage": "Rahawan dataportals's home page",
+    "goto": "Go to"
+  },
+
+  "redirect": {
+    "pagenotfound_header": "Oops, the page could not be found!",
+    "pagenotfound-label": "The Rahawan dataportal",
+    "pagenotfound-text": "This may be because open data. Hopefully these links can help you find what you were looking for.",
+    "pagenotfound-link": "Home page",
+    "pagenotfound-link2": "Search data"
+  }
+}

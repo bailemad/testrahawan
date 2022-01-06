@@ -1,0 +1,16 @@
+{
+  "greetingsMessage": "Hallo zusammen!",
+  "greetingsMessageTitle": "Hallo!",
+  "helloWorld": "cvbcvb cvbcv from {component}!",
+  "goodbye": "cvbbbbbbbdhh",
+  "learn_to": "Hello,xxxxxx let's learn how to use React-Intl",
+  "price_display": "How xxxxx{n, number, ::currency/USD} is displayed in your selected language",
+  "number_display": "Thisxxxxx is how {n, number} is formatted in the selected locale",
+  "start_today": "Start xxxxToday: {d, date}",
+  "about_project": "About thxxxe project",
+  "contact_us": "Contactxxxx us",
+  "click_count": "You clicked xxxxxxxx{count, plural, one {# time} other {# times}}",
+  "click_button": "Please click xxxxthe button below",
+  "click_here": "click here",
+  "languages": "lanag"
+}

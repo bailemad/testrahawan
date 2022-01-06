@@ -1,0 +1,34 @@
+{
+  "start": {
+    "path": "",
+    "title": "The Rahawan dataportal"
+  },
+  "about-us": {
+    "path": "about-us",
+    "title": "About us"
+  },
+  "about": {
+    "path": "about-this-website",
+    "title": "About this website"
+  },
+  "vision": {
+    "path": "vision",
+    "title": "Our Vision"
+  },
+  "service": {
+    "path": "service",
+    "title": "Our Services"
+  },
+  "join-us": {
+    "path": "join-us",
+    "title": "Join Us"
+  },
+  "register": {
+    "path": "sign-up",
+    "title": "Sign up"
+  },
+  "login": {
+    "path": "login",
+    "title": "Login"
+  }
+}

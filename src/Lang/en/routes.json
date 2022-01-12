@@ -30,5 +30,13 @@
   "login": {
     "path": "login",
     "title": "Login"
+  },
+  "forget": {
+    "path": "forget-password",
+    "title": "Forget password"
+  },
+  "changepass": {
+    "path": "change-password",
+    "title": "Change password"
   }
 }

@@ -1,3 +1,4 @@
+import i18n from '@/Config/Locale/i18n';
 import { logging } from '@/Config/logging';
 import { updatePassword } from 'firebase/auth';
 import { MDBValidation, MDBInput, MDBBtn } from 'mdb5-design-system';
@@ -64,8 +65,8 @@ export const ChangePass = () => {
     <AuthCon header="Change Password">
       <MDBValidation className="row g-3" noValidate>
         <MDBInput
-          autoComplete="new-password"
-          label="Current Password"
+          autoComplete="old-password"
+          label={`${i18n.t('pages|changepasspage|passwordcurrent-label')}`}
           type="password"
           name="oldPassword"
           id="oldPassword"
@@ -73,12 +74,14 @@ export const ChangePass = () => {
           value={passChange.old}
           size="lg"
           required
-          validation="Please provide a old password"
+          validation={`${i18n.t(
+            'pages|changepasspage|passwordcurrent-validation',
+          )}`}
           invalid
         />
         <MDBInput
           autoComplete="new-password"
-          label="Enter Password"
+          label={`${i18n.t('pages|changepasspage|password-label')}`}
           type="password"
           name="password"
           id="password"
@@ -86,12 +89,12 @@ export const ChangePass = () => {
           value={passChange.password}
           size="lg"
           required
-          validation="Please provide a password"
+          validation={`${i18n.t('pages|changepasspage|password-validation')}`}
           invalid
         />
         <MDBInput
           autoComplete="new-password"
-          label="Confirm Password"
+          label={`${i18n.t('pages|changepasspage|passwordconfirm-label')}`}
           type="password"
           name="confirm"
           id="confirm"
@@ -99,7 +102,9 @@ export const ChangePass = () => {
           value={passChange.confirm}
           size="lg"
           required
-          validation="Please provide a confrim password"
+          validation={`${i18n.t(
+            'pages|changepasspage|passwordconfirm-validation',
+          )}`}
           invalid
         />
         <div className="d-grid gap-2 d-md-block">
@@ -109,7 +114,7 @@ export const ChangePass = () => {
             color="secondary"
             onClick={passwordChange}
           >
-            Change Password
+            {i18n.t('pages|changepasspage|changepass-btn-text')}
           </MDBBtn>
         </div>
       </MDBValidation>

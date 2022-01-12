@@ -37,6 +37,7 @@ export default defineConfig({
         // nested: path.resolve(__dirname, 'nested/index.html')
       },
     },
+    minify: true,
   },
   optimizeDeps: {
     include: ['firebase/app', 'firebase/firestore'],

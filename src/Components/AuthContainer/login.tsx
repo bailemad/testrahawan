@@ -7,6 +7,8 @@ import { Providers } from '@/Config/firebase';
 import { SignInWithSocialMedia } from '@/Modules';
 import { AuthCon } from '.';
 import { ErrorText } from '../Error/errorText';
+import i18n from '@/Config/Locale/i18n';
+import { fixLangPagePath } from '@/Utils/Function';
 
 export const Login = () => {
   const [authenticating, setAuthenticating] = useState<boolean>(false);
@@ -80,7 +82,7 @@ export const Login = () => {
     <AuthCon header="Login">
       <MDBValidation className="row g-3" noValidate>
         <MDBInput
-          label="Email Address"
+          label={`${i18n.t('pages|loginpage|email-label')}`}
           id="email"
           type="email"
           name="email"
@@ -88,13 +90,13 @@ export const Login = () => {
           onChange={handleChange}
           size="lg"
           required
-          validation="Please provide username"
+          validation={`${i18n.t('pages|loginpage|email-validation')}`}
           invalid
         />
 
         <MDBInput
           autoComplete="new-password"
-          label="Enter Password"
+          label={`${i18n.t('pages|loginpage|password-label')}`}
           type="password"
           name="password"
           id="password"
@@ -102,7 +104,7 @@ export const Login = () => {
           value={user.password}
           size="lg"
           required
-          validation="Please provide a password"
+          validation={`${i18n.t('pages|loginpage|password-validation')}`}
           invalid
         />
         <div className="d-grid gap-2 d-md-block">
@@ -112,16 +114,25 @@ export const Login = () => {
             color="secondary"
             onClick={signInEmailAndPassword}
           >
-            Sign In
+            {i18n.t('pages|loginpage|signin-btn-text')}
           </MDBBtn>
         </div>
       </MDBValidation>
       <small>
         <p className="m-1 text-center">
-          Don{''}t have an account? <Link to="/register">Register here.</Link>
+          {i18n.t('pages|loginpage|register-label')}{' '}
+          <Link
+            to={fixLangPagePath(i18n.language, i18n.t('routes|register|path'))}
+          >
+            {i18n.t('pages|loginpage|register-btn-text')}
+          </Link>
         </p>
         <p className="m-1 text-center">
-          <Link to="/forget">Forget your password?</Link>
+          <Link
+            to={fixLangPagePath(i18n.language, i18n.t('routes|forget|path'))}
+          >
+            {i18n.t('pages|loginpage|forget-btn-text')}
+          </Link>
         </p>
       </small>
 
@@ -133,7 +144,8 @@ export const Login = () => {
         onClick={() => signInSocialMedia(Providers.google)}
         style={{ backgroundColor: '#dd4b39' }}
       >
-        <MDBIcon className="me-2" fab icon="google" /> Sign In with Google
+        <MDBIcon className="me-2" fab icon="google" />{' '}
+        {i18n.t('pages|loginpage|google-signin-text')}
       </MDBBtn>
     </AuthCon>
   );

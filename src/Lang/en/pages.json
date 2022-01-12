@@ -65,6 +65,51 @@
     "maintain-title": "Maintain confidentiality of customer information",
     "maintain-text": "Confidence in dealing and preserving our customers' data."
   },
+  "loginpage": {
+    "email-label": "Email Address",
+    "email-validation": "Please provide vaild email",
+    "password-label": "Enter Password",
+    "password-validation": "Please provide a password",
+    "signin-btn-text": "Sign In",
+    "register-label": "Don't have an account?",
+    "register-btn-text": "Register here.",
+    "forget-btn-text": "Forget your password?",
+    "google-signin-btn-text": "Sign In with Google"
+  },
+  "forgetpage": {
+    "email-label": "Email Address",
+    "email-validation": "Please provide vaild email",
+    "sendrest-btn-text": "Send Reset",
+    "sendrest-label": "A link has been sent to your email with instructions."
+  },
+  "changepasspage": {
+    "passwordcurrent-label": "Current Password",
+    "passwordcurrent-validation": "Please provide a current password",
+    "password-label": "Enter Password",
+    "password-validation": "Please provide a password",
+    "passwordconfirm-label": "Confirm Password",
+    "passwordconfirm-validation": "Please provide a confrim password",
+    "changepass-btn-text": "Change Password"
+  },
+  "registerpage": {
+    "firstname-label": "First Name",
+    "firstname-validation": "Please provide a current password",
+    "lastname-label": "last Name",
+    "lastname-validation": "Please provide a password",
+    "email-label": "Email Address",
+    "email-validation": "Please provide vaild email",
+    "password-label": "Enter Password",
+    "password-validation": "Please provide a password",
+    "male-label": "Male",
+    "male-validation": "Please provide a password",
+    "female-label": "Female",
+    "female-validation": "Please provide a password",
+    "upload-label": "ID Card",
+    "upload-size": "Size in bytes",
+    "register-btn-text": "Sign Up",
+    "alreadyaccount-text": "Already have an account?",
+    "signin-link-text": "Sign In"
+  },
   "notfoundpage": {
     "heading": "404 - Page not found",
     "body": "The page you requested could not be found. Hopefully one of these links can help you find the information.",

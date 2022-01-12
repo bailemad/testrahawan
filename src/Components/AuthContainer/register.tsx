@@ -32,6 +32,7 @@ import {
 } from 'firebase/storage';
 import { UploadProgress } from '@/Views/uploadProgress';
 import { ErrorText } from '../Error/errorText';
+import { fixLangPagePath } from '@/Utils/Function';
 
 export const Register = () => {
   const auth = useAuth();
@@ -213,7 +214,9 @@ export const Register = () => {
                       <div className="col">
                         <div className="form-outline">
                           <MDBInput
-                            label="First Name"
+                            label={`${i18n.t(
+                              'pages|registerpage|firstname-label',
+                            )}`}
                             id="firstname"
                             type="text"
                             name="firstname"
@@ -227,7 +230,9 @@ export const Register = () => {
                       <div className="col">
                         <div className="form-outline">
                           <MDBInput
-                            label="Last Name "
+                            label={`${i18n.t(
+                              'pages|registerpage|lastname-label',
+                            )}`}
                             id="lastname"
                             type="text"
                             name="lastname"
@@ -242,7 +247,7 @@ export const Register = () => {
 
                     <div className="form-outline mb-4">
                       <MDBInput
-                        label="Email Address"
+                        label={`${i18n.t('pages|registerpage|email-label')}`}
                         id="email"
                         type="email"
                         name="email"
@@ -256,7 +261,7 @@ export const Register = () => {
                     <div className="form-outline mb-4">
                       <MDBInput
                         autoComplete="new-password"
-                        label="Enter Password"
+                        label={`${i18n.t('pages|registerpage|password-label')}`}
                         type="password"
                         name="password"
                         id="password"
@@ -271,7 +276,7 @@ export const Register = () => {
                         name="gender"
                         id="male"
                         value="male"
-                        label="Male"
+                        label={`${i18n.t('pages|registerpage|male-label')}`}
                         onChange={handleChange}
                         required
                         invalid
@@ -281,7 +286,7 @@ export const Register = () => {
                         name="gender"
                         id="female"
                         value="female"
-                        label="Female"
+                        label={`${i18n.t('pages|registerpage|female-label')}`}
                         onChange={handleChange}
                         required
                         invalid
@@ -301,12 +306,15 @@ export const Register = () => {
                           tag="label"
                           htmlFor="inputGroupFile02"
                         >
-                          ID Card
+                          {i18n.t('pages|registerpage|upload-label')}
                         </MDBInputGroupText>
                       </MDBInputGroup>
                       {isSelected ? (
                         <div>
-                          <p>Size in bytes: {selectedFile?.size}</p>
+                          <p>
+                            {i18n.t('pages|registerpage|upload-size')}:{' '}
+                            {selectedFile?.size}
+                          </p>
                         </div>
                       ) : (
                         ''
@@ -321,7 +329,7 @@ export const Register = () => {
                       )}
                     </div>
                     <MDBRow>
-                      <MDBCol md="2" className="col-example">
+                      <MDBCol md="4" className="col-example">
                         <MDBBtn
                           disabled={registering}
                           color="dark"
@@ -335,20 +343,25 @@ export const Register = () => {
                               </span>
                             </>
                           ) : (
-                            'Next'
+                            `${i18n.t('pages|registerpage|register-btn-text')}`
                           )}
                         </MDBBtn>
                       </MDBCol>
                       <MDBCol md="8" className="col-example">
                         <small>
                           <p className="m-1 text-center">
-                            Already have an account?
-                            <Link to="/login"> Sign in</Link>
+                            <Link
+                              to={fixLangPagePath(
+                                i18n.language,
+                                i18n.t('routes|register|path'),
+                              )}
+                            >
+                              {i18n.t('pages|registerpage|signin-link-text')}
+                            </Link>
                           </p>
                         </small>
                       </MDBCol>
                     </MDBRow>
-
                     <ErrorText error={driver.error} />
                   </MDBValidation>
                 </div>

@@ -1,7 +1,9 @@
 //import i18n from '@/Services/i18Intl';
 import { IRoute } from '@/Interfaces/route';
 import { AboutPage } from '@/Pages/AboutPage';
+import { ForgetPage } from '@/Pages/ForgetPage';
 import { ServicePage } from '@/Pages/ServicePage';
+import { SignInPage } from '@/Pages/SignInPage';
 import { SignUpPage } from '@/Pages/SignUpPage';
 import { StartPage } from '@/Pages/StartPage';
 import { AppLanguage } from '../Locale';
@@ -94,6 +96,72 @@ export const routes: IRoute[] = [
     exact: true,
     component: SignUpPage,
     name: 'Sign up Page',
+    protected: false,
+  },
+  {
+    path: `/${i18n.t('routes|login|path')}`,
+    exact: true,
+    component: SignInPage,
+    name: 'Sign In Page',
+    protected: false,
+  },
+  {
+    path: `/${AppLanguage.English}/${i18n.t('routes|login|path')}`,
+    exact: true,
+    component: SignInPage,
+    name: 'Sign In Page',
+    protected: false,
+  },
+
+  {
+    path: `/${AppLanguage.Arabic}/${i18n.t('routes|login|path')}`,
+    exact: true,
+    component: SignInPage,
+    name: 'Sign In Page',
+    protected: false,
+  },
+  {
+    path: `/${i18n.t('routes|forget|path')}`,
+    exact: true,
+    component: ForgetPage,
+    name: 'Forget Page',
+    protected: false,
+  },
+  {
+    path: `/${AppLanguage.English}/${i18n.t('routes|forget|path')}`,
+    exact: true,
+    component: ForgetPage,
+    name: 'Forget Page',
+    protected: false,
+  },
+
+  {
+    path: `/${AppLanguage.Arabic}/${i18n.t('routes|forget|path')}`,
+    exact: true,
+    component: ForgetPage,
+    name: 'Forget Page',
+    protected: false,
+  },
+  {
+    path: `/${i18n.t('routes|forget|path')}`,
+    exact: true,
+    component: ForgetPage,
+    name: 'Forget Page',
+    protected: false,
+  },
+  {
+    path: `/${AppLanguage.English}/${i18n.t('routes|forget|path')}`,
+    exact: true,
+    component: ForgetPage,
+    name: 'Forget Page',
+    protected: false,
+  },
+
+  {
+    path: `/${AppLanguage.Arabic}/${i18n.t('routes|forget|path')}`,
+    exact: true,
+    component: ForgetPage,
+    name: 'Forget Page',
     protected: false,
   },
 ];

@@ -1,3 +1,4 @@
+import i18n from '@/Config/Locale/i18n';
 import { logging } from '@/Config/logging';
 import { sendPasswordResetEmail } from 'firebase/auth';
 import { MDBBtn, MDBInput, MDBValidation } from 'mdb5-design-system';
@@ -6,7 +7,7 @@ import { useAuth } from 'reactfire';
 import { AuthCon } from '.';
 import { ErrorText } from '../Error/errorText';
 
-export const Forget = () => {
+export const Forgot = () => {
   const [sending, setSending] = useState<boolean>(false);
   const [sent, setSent] = useState<boolean>(false);
   // User State
@@ -49,12 +50,12 @@ export const Forget = () => {
   return (
     <AuthCon header="Send Password Reset">
       {sent ? (
-        <p>A link has been sent to your email with instructions.</p>
+        <p>{i18n.t('pages|forgetpage|sendrest-label')}</p>
       ) : (
         <>
           <MDBValidation className="row g-3" noValidate>
             <MDBInput
-              label="Email Address"
+              label={`${i18n.t('pages|forgetpage|email-label')}`}
               id="email"
               type="email"
               name="email"
@@ -62,7 +63,7 @@ export const Forget = () => {
               onChange={handleChange}
               size="lg"
               required
-              validation="Please provide email"
+              validation={`${i18n.t('pages|forgetpage|email-validation')}`}
               invalid
             />
 
@@ -73,7 +74,7 @@ export const Forget = () => {
                 color="secondary"
                 onClick={resetPassword}
               >
-                Send Reset
+                {i18n.t('pages|forgetpage|sendrest-btn-text')}
               </MDBBtn>
             </div>
           </MDBValidation>

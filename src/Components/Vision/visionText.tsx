@@ -19,7 +19,7 @@ export const VisionText: React.FC<IVisionTextProps> = () => {
         <div className="d-flex justify-content-start align-items-center h-100 ps-3">
           <div className="text-start ps-5 text-light">
             <h1 className="mb-3 fw-bolder fs-1">
-              {i18n.t('pages|aboutuspage|heading')}
+              {i18n.t('pages|visionpage|heading')}
             </h1>
           </div>
         </div>

@@ -6,6 +6,7 @@ import { ServicePage } from '@/Pages/ServicePage';
 import { SignInPage } from '@/Pages/SignInPage';
 import { SignUpPage } from '@/Pages/SignUpPage';
 import { StartPage } from '@/Pages/StartPage';
+import { VisionPage } from '@/Pages/VisionPage/visionPage';
 import { AppLanguage } from '../Locale';
 import i18n from '../Locale/i18n';
 
@@ -54,6 +55,7 @@ export const routes: IRoute[] = [
     name: 'About Page',
     protected: false,
   },
+
   {
     path: `/${i18n.t('routes|service|path')}`,
     exact: true,
@@ -65,7 +67,7 @@ export const routes: IRoute[] = [
     path: `/${AppLanguage.English}/${i18n.t('routes|service|path')}`,
     exact: true,
     component: ServicePage,
-    name: 'About Page',
+    name: 'Service Page',
     protected: false,
   },
 
@@ -74,6 +76,28 @@ export const routes: IRoute[] = [
     exact: true,
     component: ServicePage,
     name: 'About Page',
+    protected: false,
+  },
+  {
+    path: `/${i18n.t('routes|vision|path')}`,
+    exact: true,
+    component: VisionPage,
+    name: 'Vision Page',
+    protected: false,
+  },
+  {
+    path: `/${AppLanguage.English}/${i18n.t('routes|vision|path')}`,
+    exact: true,
+    component: VisionPage,
+    name: 'Vision Page',
+    protected: false,
+  },
+
+  {
+    path: `/${AppLanguage.Arabic}/${i18n.t('routes|vision|path')}`,
+    exact: true,
+    component: VisionPage,
+    name: 'Vision Page',
     protected: false,
   },
   {

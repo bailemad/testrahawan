@@ -7,7 +7,7 @@ import { ServicePage } from '@/Pages/ServicePage';
 import { SignInPage } from '@/Pages/SignInPage';
 import { SignUpPage } from '@/Pages/SignUpPage';
 import { StartPage } from '@/Pages/StartPage';
-import { VisionPage } from '@/Pages/VisionPage/visionPage';
+import { VisionPage } from '@/Pages/VisionPage';
 import { AppLanguage } from '../Locale';
 import i18n from '../Locale/i18n';
 

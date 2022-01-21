@@ -31,16 +31,16 @@
     "transparency-title": "Transparency",
     "transparency-text": "We conduct our business with the highest degree of transparency and in full compliance with international standards for the practice of activity.",
     "why-title": "Why Rahawan?",
-    "why-text": "With Rahwan... Your safety is par excellence With your use of a Rahwan on your trips, the trip is covered by insurance against injuries with Misr Insurance Company without incurring any additional costs."
+    "why-text": "With Rahawan... Your safety is par excellence With your use of a Rahwan on your trips, the trip is covered by insurance against injuries with Misr Insurance Company without incurring any additional costs."
   },
   "servicepage": {
     "heading": "Our Service",
     "read-more": "Reade more",
     "possibility-title": "The possibility to do the rides of your choice for the means of transport you want",
     "possibility-text": "possibility to do the rides of your choice for the means of.",
-    "downloadapp-title": "Download the app and see more of Rawan's options",
-    "downloadapp-text": "app and see more of Rawan's options",
-    "continuous-title": "Continuous offers of Rahuan options",
+    "downloadapp-title": "Download the app and see more of Rahawan's options",
+    "downloadapp-text": "app and see more of Rahawan's options",
+    "continuous-title": "Continuous offers of Rahawan options",
     "continuous-text": "The main principle in our management is integrity.",
     "rahawanvip-title": "Rahawan VIP",
     "rahawanvip-text": "To serve businessmen and investors and characterized by the availability of the latest types of cars in the world.",
@@ -49,7 +49,7 @@
     "advantages-title": "The advantages of choosing Rahawan",
     "advantages-text": "Low and competitive price can be negotiated, Your choice of Routine Pawns enjoy the trip, You want to go to work, private, airport, club.",
     "rahawanfemale-title": "Rahawan female",
-    "rahawanfemale-text": "Providing transport services for women only through female partners of Rawan (Kabaten)"
+    "rahawanfemale-text": "Providing transport services for women only through female partners of Rahawan (Kabaten)"
   },
   "visionpage": {
     "heading": "Our Vision",
@@ -66,8 +66,9 @@
     "maintain-text": "Confidence in dealing and preserving our customers' data."
   },
   "loginpage": {
+    "loginpage-title": "Login",
     "email-label": "Email Address",
-    "email-validation": "Please provide vaild email",
+    "email-validation": "Please provide valid email",
     "password-label": "Enter Password",
     "password-validation": "Please provide a password",
     "signin-btn-text": "Sign In",
@@ -77,27 +78,30 @@
     "google-signin-btn-text": "Sign In with Google"
   },
   "forgetpage": {
+    "forgetpage-title": "Send Password Reset",
     "email-label": "Email Address",
-    "email-validation": "Please provide vaild email",
+    "email-validation": "Please provide valid email",
     "sendrest-btn-text": "Send Reset",
     "sendrest-label": "A link has been sent to your email with instructions."
   },
   "changepasspage": {
+    "changepasspage-title": "Change Password",
     "passwordcurrent-label": "Current Password",
     "passwordcurrent-validation": "Please provide a current password",
     "password-label": "Enter Password",
     "password-validation": "Please provide a password",
     "passwordconfirm-label": "Confirm Password",
-    "passwordconfirm-validation": "Please provide a confrim password",
+    "passwordconfirm-validation": "Please provide a confirm password",
     "changepass-btn-text": "Change Password"
   },
   "registerpage": {
+    "registerpage-title": "Sign up now",
     "firstname-label": "First Name",
     "firstname-validation": "Please provide a current password",
     "lastname-label": "last Name",
     "lastname-validation": "Please provide a password",
     "email-label": "Email Address",
-    "email-validation": "Please provide vaild email",
+    "email-validation": "Please provide valid email",
     "password-label": "Enter Password",
     "password-validation": "Please provide a password",
     "male-label": "Male",

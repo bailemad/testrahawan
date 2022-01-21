@@ -5,7 +5,7 @@ import { MDBBtn, MDBInput, MDBValidation } from 'mdb5-design-system';
 import { useState } from 'react';
 import { useAuth } from 'reactfire';
 import { AuthCon } from '.';
-import { ErrorText } from '../Error/errorText';
+import { ErrorText } from '@/Views/errorText';
 
 export const Forgot = () => {
   const [sending, setSending] = useState<boolean>(false);
@@ -48,7 +48,7 @@ export const Forgot = () => {
       });
   };
   return (
-    <AuthCon header="Send Password Reset">
+    <AuthCon header={`${i18n.t('pages|forgetpage|forgetpage-title')}`}>
       {sent ? (
         <p>{i18n.t('pages|forgetpage|sendrest-label')}</p>
       ) : (

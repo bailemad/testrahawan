@@ -1,21 +1,14 @@
-import { Auth, User } from 'firebase/auth';
+import { User } from 'firebase/auth';
 import { MDBNavbarBrand } from 'mdb5-design-system';
-import { useAuth } from 'reactfire';
 
 export interface IUserDetailsProps {
   user: User | null;
 }
 
 export const UserDetails: React.FC<IUserDetailsProps> = (userProps) => {
-  const auth = useAuth();
-  const signOut = (auth: Auth) =>
-    auth.signOut().then(() => console.log('signed out'));
   return (
     <>
       <MDBNavbarBrand href="/profile">
-        <span>welcome {userProps.user?.displayName}...</span>
-      </MDBNavbarBrand>
-      <MDBNavbarBrand>
         <span>welcome {userProps.user?.displayName}...</span>
       </MDBNavbarBrand>
 

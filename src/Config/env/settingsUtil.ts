@@ -44,14 +44,14 @@ export class SettingsUtil {
     }
 
     switch (url) {
-      case 'www-sandbox.dataportal.se':
+      case 'www-sandbox.rahawan.eg':
         //SettingsUtil.current = new Settings_Sandbox();
         break;
       case 'www.dataportal.se':
       case 'dataportal.se':
         SettingsUtil.current = new Settings_Prod();
         break;
-      case 'digg-test-dataportal.azurewebsites.net':
+      case 'digg-test-rahawan.azurewebsites.net':
         //SettingsUtil.current = new Settings_Test();
         break;
       default:

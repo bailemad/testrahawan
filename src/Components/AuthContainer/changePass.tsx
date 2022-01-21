@@ -6,7 +6,7 @@ import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useAuth } from 'reactfire';
 import { AuthCon } from '.';
-import { ErrorText } from '../Error/errorText';
+import { ErrorText } from '@/Views/errorText';
 
 export const ChangePass = () => {
   const [changing, setChanging] = useState<boolean>(false);
@@ -62,7 +62,7 @@ export const ChangePass = () => {
     navigate(`/`);
   }
   return (
-    <AuthCon header="Change Password">
+    <AuthCon header={`${i18n.t('pages|changepasspage|changepasspage-title')}`}>
       <MDBValidation className="row g-3" noValidate>
         <MDBInput
           autoComplete="old-password"

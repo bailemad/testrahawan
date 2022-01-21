@@ -22,7 +22,13 @@ import {
 import { IHeaderProps } from '@/Interfaces/page';
 import { AppLanguage } from '@/Config/Locale';
 import i18n from '@/Config/Locale/i18n';
-import { LangSwitch, LoginView, LogoView, SignUpView } from '@/Views';
+import {
+  LangSwitch,
+  LoginView,
+  LogoutView,
+  LogoView,
+  SignUpView,
+} from '@/Views';
 import { useSigninCheck } from 'reactfire';
 import { UserDetails } from '../AuthContainer/userDetails';
 import { Link } from 'react-router-dom';
@@ -136,11 +142,16 @@ export const Header: React.FC<IHeaderProps> = ({ env, activeLink }) => {
             >
               <LangSwitch />
               {signinResult?.signedIn ? (
-                <UserDetails user={signinResult?.user} />
+                <>
+                  <UserDetails user={signinResult?.user} />
+                  <LogoutView />
+                </>
               ) : (
-                <LoginView />
+                <>
+                  <LoginView />
+                  <SignUpView />
+                </>
               )}
-              <SignUpView />
             </div>
           </MDBCollapse>
         </MDBContainer>

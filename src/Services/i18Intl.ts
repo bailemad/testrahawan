@@ -1,5 +1,3 @@
-import intlMessagesEL from '../Lang/de.json';
-import intlMessagesEN from '../Lang/en.json';
 import keys from 'lodash/keys';
 
 type i18nConfig = {
@@ -15,9 +13,10 @@ interface FlattenedDictionary {
   [x: string]: string;
 }
 
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
 const messagesMap: Record<string, any> = {
-  el: intlMessagesEL,
-  en: intlMessagesEN,
+  el: '',
+  en: '',
 };
 class LocaleService {
   private readonly defaultLocale: string;

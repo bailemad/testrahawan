@@ -2,6 +2,7 @@
 import { IRoute } from '@/Interfaces/route';
 import { AboutPage } from '@/Pages/AboutPage';
 import { ForgetPage } from '@/Pages/ForgetPage';
+import { NotFoundPage } from '@/Pages/NotFoundPage';
 import { ServicePage } from '@/Pages/ServicePage';
 import { SignInPage } from '@/Pages/SignInPage';
 import { SignUpPage } from '@/Pages/SignUpPage';
@@ -186,6 +187,28 @@ export const routes: IRoute[] = [
     exact: true,
     component: ForgetPage,
     name: 'Forget Page',
+    protected: false,
+  },
+  {
+    path: '/:path*',
+    exact: true,
+    component: NotFoundPage,
+    name: 'NotFound Page',
+    protected: false,
+  },
+  {
+    path: `/${AppLanguage.English}/:path*`,
+    exact: true,
+    component: NotFoundPage,
+    name: 'NotFound Page',
+    protected: false,
+  },
+
+  {
+    path: `/${AppLanguage.Arabic}/:path*`,
+    exact: true,
+    component: NotFoundPage,
+    name: 'NotFound Page',
     protected: false,
   },
 ];

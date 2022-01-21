@@ -25,14 +25,5 @@ export abstract class EnvSettings {
 
   abstract GA_MEASUREMENT_ID: string;
 
-  abstract FIREBASE_API_KEY: string;
-  abstract FIREBASE_AUTH_DOMAIN: string;
-  abstract FIREBASE_DATABASE_URL: string;
-  abstract FIREBASE_PROJECT_ID: string;
-  abstract FIREBASE_STORAGE_BUCKET: string;
-  abstract FIREBASE_MESSAGING_SENDER_ID: string;
-  abstract FIREBASE_APP_ID: string;
-  abstract FIREBASE_MEASUREMENT_ID: string;
-
   abstract envName: string;
 }

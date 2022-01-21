@@ -6,9 +6,10 @@ import { MDBValidation, MDBInput, MDBBtn, MDBIcon } from 'mdb5-design-system';
 import { Providers } from '@/Config/firebase';
 import { SignInWithSocialMedia } from '@/Modules';
 import { AuthCon } from '.';
-import { ErrorText } from '../Error/errorText';
+import { ErrorText } from '@/Views/errorText';
 import i18n from '@/Config/Locale/i18n';
 import { fixLangPagePath } from '@/Utils/Function';
+import { omit } from 'lodash';
 
 export const Login = () => {
   const [authenticating, setAuthenticating] = useState<boolean>(false);
@@ -18,9 +19,63 @@ export const Login = () => {
     password: '',
     error: '',
   });
+  const [formValue, setFormValue] = useState({
+    fname: '',
+    lname: '',
+    email: '',
+    city: '',
+    state: '',
+    zip: '',
+  });
+
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  const onChange = (e: any) => {
+    setFormValue({ ...formValue, [e.target.name]: e.target.value });
+  };
+  const validate = (
+    event: React.ChangeEvent<HTMLInputElement>,
+    name: string,
+    value: string,
+  ) => {
+    //A function to validate each input values
+    //console.log(value);
+    switch (name) {
+      case 'email':
+        if (
+          !new RegExp(
+            /^(([^<>()[\]\\.,;:\s@"]+(\.[^<>()[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/,
+          ).test(value)
+        ) {
+          setUser({
+            ...user,
+            error: 'Enter a valid email address',
+          });
+        }
+        console.log(user.error);
+        break;
+
+      case 'password':
+        if (
+          !new RegExp(/^(?=.*?[A-Z])(?=.*?[a-z])(?=.*?[0-9]).{8,}$/).test(value)
+        ) {
+          console.log(user.error);
+          setUser({
+            ...user,
+            error:
+              'Password should contains atleast 8 charaters and containing uppercase,lowercase and numbers',
+          });
+        }
+        break;
+
+      default:
+        break;
+    }
+  };
   // onChange function
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  const handleChange = (e: React.ChangeEvent<any>) => {
+  const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    e.persist();
+    validate(e, e.target.name, e.target.value);
     setUser({
       ...user,
       [e.target.name]: e.target.value,
@@ -29,15 +84,39 @@ export const Login = () => {
   };
   const navigate = useNavigate();
   const auth = useAuth();
+
   const signInEmailAndPassword = async (
     event: React.MouseEvent<HTMLButtonElement>,
   ) => {
-    event.preventDefault();
+    if (user.email.length < 0 || user.password.length < 0) {
+      return;
+    }
+    if (user.email === '' || user.password === '') {
+      return;
+    }
+    if (event) event.preventDefault();
+
+    if (
+      Object.keys(user.error).length === 0 &&
+      Object.keys(user).length !== 0
+    ) {
+      console.log('no Error');
+    } else {
+      alert('There is an Error!');
+    }
+    if (user.error !== '')
+      setUser({
+        ...user,
+        error: '',
+      });
+    //event.preventDefault();
     // console.log(password);
+    setAuthenticating(true);
     await signInWithEmailAndPassword(auth, user.email, user.password)
       .then((result) => {
         //logging.info(result);
         if (!result.user.emailVerified) {
+          setAuthenticating(false);
           setUser({
             ...user,
             error: 'Please verify your email before to continue',
@@ -50,6 +129,7 @@ export const Login = () => {
       })
       .catch((error) => {
         //logging.error(error);
+        setAuthenticating(false);
         setUser({
           ...user,
           error: error.message,
@@ -79,35 +159,38 @@ export const Login = () => {
       });
   };
   return (
-    <AuthCon header="Login">
+    <AuthCon header={`${i18n.t('pages|loginpage|loginpage-title')}`}>
       <MDBValidation className="row g-3" noValidate>
-        <MDBInput
-          label={`${i18n.t('pages|loginpage|email-label')}`}
-          id="email"
-          type="email"
-          name="email"
-          value={user.email}
-          onChange={handleChange}
-          size="lg"
-          required
-          validation={`${i18n.t('pages|loginpage|email-validation')}`}
-          invalid
-        />
+        <div className="col-md-6">
+          <MDBInput
+            label={`${i18n.t('pages|loginpage|email-label')}`}
+            id="email"
+            type="email"
+            name="email"
+            value={user.email}
+            onChange={handleChange}
+            size="lg"
+            required
+            validation={`${i18n.t('pages|loginpage|email-validation')}`}
+            invalid
+          />
+        </div>
+        <div className="col-md-6">
+          <MDBInput
+            label={`${i18n.t('pages|loginpage|password-label')}`}
+            type="password"
+            name="password"
+            id="password"
+            onChange={handleChange}
+            value={user.password}
+            size="lg"
+            required
+            validation={`${i18n.t('pages|loginpage|password-validation')}`}
+            invalid
+          />
+        </div>
 
-        <MDBInput
-          autoComplete="new-password"
-          label={`${i18n.t('pages|loginpage|password-label')}`}
-          type="password"
-          name="password"
-          id="password"
-          onChange={handleChange}
-          value={user.password}
-          size="lg"
-          required
-          validation={`${i18n.t('pages|loginpage|password-validation')}`}
-          invalid
-        />
-        <div className="d-grid gap-2 d-md-block">
+        <div className="col-12">
           <MDBBtn
             disabled={authenticating}
             active
@@ -116,6 +199,7 @@ export const Login = () => {
           >
             {i18n.t('pages|loginpage|signin-btn-text')}
           </MDBBtn>
+          {/* <MDBBtn type="submit">Submit form</MDBBtn> */}
         </div>
       </MDBValidation>
       <small>

@@ -15,9 +15,5 @@ export const AuthRoute: React.FunctionComponent<IAuthRouteProps> = (
     logging.warn('No user detected, redirecting');
     navigate('/login');
   }
-  return (
-    <>
-      <div>{authRouteProps.children}</div>
-    </>
-  );
+  return <>{authRouteProps.children}</>;
 };

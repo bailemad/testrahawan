@@ -2,7 +2,7 @@ import i18n from 'i18next';
 
 import { initReactI18next } from 'react-i18next';
 import LanguageDetector from 'i18next-browser-languagedetector';
-import common_sv from '../../Lang/sv/common.json';
+
 import common_en from '../../Lang/en/common.json';
 import pages_en from '../../Lang/en/pages.json';
 import routes_en from '../../Lang/en/routes.json';
@@ -26,7 +26,7 @@ i18n
         routes: routes_en,
       },
       sv: {
-        common: common_sv,
+        common: common_ar,
       },
       ar: {
         common: common_ar,
@@ -35,7 +35,7 @@ i18n
       },
     },
     load: 'languageOnly',
-    supportedLngs: ['sv', 'en', 'ar'],
+    supportedLngs: ['en', 'ar'],
     fallbackLng: {
       'sv-SE': ['se'],
       'ar-SA': ['ar'],

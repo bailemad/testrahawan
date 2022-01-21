@@ -31,7 +31,7 @@ import {
   uploadBytesResumable,
 } from 'firebase/storage';
 import { UploadProgress } from '@/Views/uploadProgress';
-import { ErrorText } from '../Error/errorText';
+import { ErrorText } from '@/Views/errorText';
 import { fixLangPagePath } from '@/Utils/Function';
 
 export const Register = () => {
@@ -207,7 +207,9 @@ export const Register = () => {
               >
                 <div className="p-3">
                   <div>
-                    <h3 className="mb-3 fs-3">Sign up now</h3>
+                    <h3 className="mb-3 fs-3">
+                      {i18n.t('pages|registerpage|registerpage-title')}
+                    </h3>
                   </div>
                   <MDBValidation noValidate>
                     <div className="row mb-4 form-outline">
@@ -353,7 +355,7 @@ export const Register = () => {
                             <Link
                               to={fixLangPagePath(
                                 i18n.language,
-                                i18n.t('routes|register|path'),
+                                i18n.t('routes|login|path'),
                               )}
                             >
                               {i18n.t('pages|registerpage|signin-link-text')}
